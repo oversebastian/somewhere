@@ -23,3 +23,7 @@ body{font-optical-sizing:none}
 /* Music Artwork — illustration geometry and colors from Somewhere.fig. */
 .music-art div{position:absolute}.card-video{grid-column:1/-1}.video-card-beta{display:none}
 @media(max-width:700px){.video-card-beta{display:block}.music .service-copy{width:calc(808*var(--u))}}
+
+/* Payment: spacing from the desktop and mobile Figma frames. */
+.payment-page .footer{padding-bottom:calc(119*var(--u))}
+@media(max-width:700px){.payment-page .service-copy{width:calc(808*var(--u))}.payment-page .cta{margin-top:calc(177*var(--u))}.payment-page .footer{padding-bottom:calc(111*var(--u))}}
